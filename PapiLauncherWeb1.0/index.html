@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Papi Launcher es un launcher de Minecraft de código abierto enfocado en privacidad, personalización y facilidad de uso."
+    />
+    <title>Papi Launcher</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav" aria-label="Navegacion principal">
+        <a class="nav-brand" href="#top" aria-label="Papi Launcher inicio">
+          <img src="assets/icon.png" alt="Papi Launcher" />
+        </a>
+
+        <button class="nav-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links" data-nav-links>
+          <a href="#">Descargar</a>
+          <a href="#caracteristicas">Características</a>
+          <a href="#">GitHub</a>
+          <a href="#">Discord</a>
+          <a href="#">YouTube</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-overlay"></div>
+        <img
+          class="corner-logo"
+          src="assets/thelauncherforpapi.png"
+          alt="The Launcher for Papi"
+        />
+
+        <div class="hero-content">
+          <div class="hero-badge">Open source Minecraft launcher</div>
+          <img
+            class="hero-logo"
+            src="assets/papilauncher_land.png"
+            alt="Papi Launcher"
+            id="hero-title"
+          />
+          <p>
+            Papi Launcher es un launcher de Minecraft de código abierto enfocado en la
+            privacidad, la personalización y la facilidad de uso.
+          </p>
+          <div class="hero-actions" aria-label="Acciones principales">
+            <a class="button button-primary" href="#">Descargar</a>
+            <a class="button button-secondary" href="#">GitHub</a>
+          </div>
+        </div>
+
+        <a class="scroll-cue" href="#caracteristicas" aria-label="Ir a caracteristicas">
+          <span></span>
+        </a>
+      </section>
+
+      <section class="section features" id="caracteristicas" aria-labelledby="features-title">
+        <div class="section-heading">
+          <p class="eyebrow">Características</p>
+          <h2 id="features-title">Control, privacidad y mods en un solo launcher.</h2>
+          <p>
+            Papi Launcher busca ofrecer la facilidad de uso de TLauncher, pero sin
+            publicidad invasiva, sin telemetría innecesaria y con mayor transparencia
+            gracias a su código abierto.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="feature-card reveal">
+            <span class="card-icon">OS</span>
+            <h3>Código Abierto</h3>
+            <p>Código auditable y transparente para que la comunidad pueda revisar, mejorar y confiar.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="card-icon">PR</span>
+            <h3>Enfoque en la Privacidad</h3>
+            <p>Sin telemetría innecesaria y con decisiones pensadas para proteger tus datos.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="card-icon">AD</span>
+            <h3>Sin Anuncios</h3>
+            <p>Una experiencia limpia, directa y sin publicidad invasiva al iniciar tus partidas.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="card-icon">MC</span>
+            <h3>Soporte para Cuentas de Minecraft</h3>
+            <p>Compatible con cuentas Microsoft y cuentas locales, con mas opciones planificadas.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="card-icon">FX</span>
+            <h3>Compatibilidad con Forge, Fabric y NeoForge</h3>
+            <p>Gestiona versiones Vanilla y modloaders populares con base en OpenLauncher.</p>
+          </article>
+          <article class="feature-card reveal">
+            <span class="card-icon">IN</span>
+            <h3>Perfiles e Instancias Personalizadas</h3>
+            <p>Separa configuraciones, mods y mundos para mantener cada experiencia ordenada.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section updates" aria-labelledby="updates-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Desarrollo</p>
+          <h2 id="updates-title">Novedades del desarrollo</h2>
+        </div>
+
+        <div class="update-grid">
+          <article class="update-card reveal">
+            <p class="update-number">01</p>
+            <h3>Correccion de errores</h3>
+            <p>Ajustes continuos para mejorar estabilidad, arranque y gestión de versiones.</p>
+          </article>
+          <article class="update-card reveal">
+            <p class="update-number">02</p>
+            <h3>Funcionalidad de contenedores añadida</h3>
+            <p>Trabajo en aislamiento de entornos para instalaciones más organizadas y flexibles.</p>
+          </article>
+          <article class="update-card reveal">
+            <p class="update-number">03</p>
+            <h3>Mejoras visuales e interfaz</h3>
+            <p>Interfaz moderna desarrollada con JavaFX, enfocada en claridad y uso diario.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <a href="#top" class="footer-brand">
+          <img src="assets/icon.png" alt="" />
+          <span>Papi Launcher</span>
+        </a>
+        <div class="footer-links">
+          <a href="#">GitHub</a>
+          <a href="#">Discord</a>
+          <a href="#">YouTube</a>
+        </div>
+        <p>&copy; <span id="year"></span> Papi Launcher. Código abierto para la comunidad.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
